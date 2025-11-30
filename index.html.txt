@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Мой сайт</title>
+</head>
+<body>
+  <h1>Нугербекова Камилла — П-23-61б</h1>
+  <p>Это тестовый сайт для GitHub Pages.</p>
+</body>
+</html>
